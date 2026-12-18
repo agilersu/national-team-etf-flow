@@ -99,8 +99,9 @@ https://agilersu.github.io/national-team-etf-flow/broad.html
 
 
 ### 应用
- - ** 国家队**：
-https://agilersu.github.io/national-team-etf-flow/
+
+####  - ** 国家队**：https://agilersu.github.io/national-team-etf-flow/
+
 
 
 国家队相关宽基ETF篮子资金是在持续买入是否意味着，这支ETF对应的多支股票价格会持续上涨 ？
@@ -438,8 +439,7 @@ ETF上涨通常由权重较大的股票带动。即使指数持续上涨：
 
 
 
-- **全市场宽基 **：
-https://agilersu.github.io/national-team-etf-flow/broad.html
+####  -  **全市场宽基 **：https://agilersu.github.io/national-team-etf-flow/broad.html
 
 页面和上一页的区别要先分清，否则容易误用：
 
